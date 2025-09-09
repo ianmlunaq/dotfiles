@@ -102,7 +102,7 @@
     },
     "window.zoomLevel": 1,
     "explorer.confirmDelete": false,
-    "editor.fontFamily": "Cascadia Code NF, 'Courier New', monospace",
+    "editor.fontFamily": "Cascadia Code NF",
     "redhat.telemetry.enabled": false,
     "code-runner.runInTerminal": true,
     "accessibility.signals.save": {
@@ -133,5 +133,6 @@
         "org.mockito.Answers.*"
     ],
     "database-client.autoSync": true,
-    "chat.commandCenter.enabled": false
+    "chat.commandCenter.enabled": false,
+    "terminal.integrated.defaultProfile.linux": ""
 }
